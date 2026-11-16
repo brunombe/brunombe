@@ -33,10 +33,8 @@ Olá, meu nome é Bruno M. Benites, tenho 27 anos, sou formado em Engenharia de 
 - Slipknot
 - Restart (Favor, não rir)
 - Gun Dog
-- Iron Maiden
 - Radiohead
 - Creed
-- Deftones
 - Disturbed
 - Matanza
 - Cartola
@@ -44,7 +42,6 @@ Olá, meu nome é Bruno M. Benites, tenho 27 anos, sou formado em Engenharia de 
 **Franquias de jogos favoritas:**
 - Persona
 - Shin Megami Tensei
-- Half Life
 - Ace Attorney
 - Mario Kart
 - Castlevania
@@ -52,6 +49,7 @@ Olá, meu nome é Bruno M. Benites, tenho 27 anos, sou formado em Engenharia de 
 - Sonic the Hedgehog
 - Fire Emblem
 - Dark Souls
+- Half Life
 - Rhythm Heaven
 - The Legend of Zelda
 
