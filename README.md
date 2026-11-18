@@ -23,35 +23,6 @@ Olá, meu nome é Bruno M. Benites, tenho 27 anos, sou formado em Engenharia de 
 - 🔬 Atuei no **CNPq** com simulações estatísticas (Monte Carlo) aplicadas a modelos matemáticos epidemiológicos, com resultados **publicados na Revista PIBIC 2024**
 - 🎮 Nas horas vagas: música, jogos, academia e aprender sobre a história de nosso mundo.
 
-**Bandas/Artistas favoritas:**
-- Angra
-- Charlie Brown Jr.
-- CPM 22
-- Linkin Park
-- The Smiths
-- Alice in Chains
-- Slipknot
-- Restart (Favor, não rir)
-- Gun Dog
-- Radiohead
-- Creed
-- Disturbed
-- Matanza
-- Cartola
-
-**Franquias de jogos favoritas:**
-- Persona
-- Shin Megami Tensei
-- Ace Attorney
-- Mario Kart
-- Castlevania
-- Wario Ware
-- Sonic the Hedgehog
-- Fire Emblem
-- Dark Souls
-- Half Life
-- Rhythm Heaven
-- The Legend of Zelda
 
 ---
 
@@ -125,6 +96,36 @@ Olá, meu nome é Bruno M. Benites, tenho 27 anos, sou formado em Engenharia de 
 - Modelagem Matemática de Epidemias (2022/2023)
 - Estudo de modelos matemáticos de espalhamento de epidemias com vacinação e acoplamento com dinâmicas de opinião (2023/2024)
 
+---
+**Bandas/Artistas favoritas:**
+- Angra
+- Charlie Brown Jr.
+- CPM 22
+- Linkin Park
+- The Smiths
+- Alice in Chains
+- Slipknot
+- Restart (Favor, não rir)
+- Gun Dog
+- Radiohead
+- Creed
+- Disturbed
+- Matanza
+- Cartola
+
+**Franquias de jogos favoritas:**
+- Persona
+- Shin Megami Tensei
+- Ace Attorney
+- Mario Kart
+- Castlevania
+- Wario Ware
+- Sonic the Hedgehog
+- Fire Emblem
+- Dark Souls
+- Half Life
+- Rhythm Heaven
+- The Legend of Zelda
 ---
 
 ## GitHub Stats
