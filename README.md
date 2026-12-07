@@ -1,8 +1,9 @@
+```markdown
 <div align="center">
 
 <h1>Bruno Maieiro Benites</h1>
 
-### Desenvolvedor de Software · Bolsista de Inovação Tecnológica (FAPERJ) · Graduando em Ciência da Computação (UFF) · Engenheiro de Recursos Hídricos e do Meio Ambiente (UFF)
+### Software Developer · Technological Innovation Fellow (FAPERJ) · Computer Science Undergraduate (UFF) · Water Resources and Environmental Engineer (UFF)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bruno-benites/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brunomaieiro@gmail.com)
@@ -13,20 +14,19 @@
 
 ---
 
-## Sobre mim
+## About Me
 
-Olá, meu nome é Bruno M. Benites, tenho 27 anos, sou formado em Engenharia de Recursos Hídricos e do Meio Ambiente pela UFF e hoje estou cursando Ciência da Computação na mesma instituição. Atualmente, trabalho como **Desenvolvedor de Software e Bolsista de Inovação Tecnológica (FAPERJ)** na Pitecg, focado em soluções de monitoramento de ecossistemas e gestão de riscos urbanos. Seja bem-vindo ao meu perfil do GitHub!!
+Hi, my name is Bruno M. Benites. I'm 27 years old, hold a degree in Water Resources and Environmental Engineering from UFF, and am currently pursuing a Computer Science degree at the same institution. Right now, I work as a **Software Developer and Technological Innovation Fellow (FAPERJ)** at Pitecg, focusing on ecosystem monitoring and urban risk management solutions. Welcome to my GitHub profile!!
 
-- 🖥️ Construo **APIs escaláveis em Python (FastAPI)** com rotinas assíncronas para processamento de webhooks e dados
-- 📊 Desenvolvo **dashboards dinâmicos** com React + TypeScript + ApexCharts e mapas geoespaciais interativos com Leaflet
-- 🤖 Arquitetei um pipeline de **geração autônoma de relatórios em DOCX**, integrando **LLMs locais (Ollama)** para redação de diagnósticos e recomendações técnicas
-- 🔬 Atuei no **CNPq** com simulações estatísticas (Monte Carlo) aplicadas a modelos matemáticos epidemiológicos, com resultados **publicados na Revista PIBIC 2024**
-- 🎮 Nas horas vagas: música, jogos, academia e aprender sobre a história de nosso mundo.
-
+- 🖥️ I build **scalable Python APIs (FastAPI)** with asynchronous routines for webhook and data processing
+- 📊 I develop **dynamic dashboards** with React + TypeScript + ApexCharts and interactive geospatial maps with Leaflet
+- 🤖 I architected an **automated DOCX report generation pipeline**, integrating **local LLMs (Ollama)** to draft technical diagnostics and recommendations
+- 🔬 I conducted research with **CNPq** using statistical simulations (Monte Carlo) applied to mathematical epidemiological models, with results **published in Revista PIBIC 2024**
+- 🎮 In my free time: music, gaming, working out, and learning about world history.
 
 ---
 
-## Tecnologias & Ferramentas
+## Technologies & Tools
 
 ### Front-end
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -44,25 +44,25 @@ Olá, meu nome é Bruno M. Benites, tenho 27 anos, sou formado em Engenharia de 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
-### Banco de Dados & Infra
+### Databases & Infrastructure
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-### Dados, Automação & IA Aplicada
+### Data, Automation & Applied AI
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
 ![Prophet](https://img.shields.io/badge/Prophet-0072C6?style=for-the-badge&logo=python&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
-### Geoprocessamento
+### Geoprocessing
 ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
 ![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white)
 ![ArcGIS](https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=esri&logoColor=white)
 
-### Ferramentas & Outros
+### Tools & Other
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Adobe Premiere](https://img.shields.io/badge/Adobe%20Premiere-9999FF?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white)
 ![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=Adobe%20Photoshop&logoColor=black)
@@ -70,34 +70,34 @@ Olá, meu nome é Bruno M. Benites, tenho 27 anos, sou formado em Engenharia de 
 
 ---
 
-## Idiomas
+## Languages
 
-| Idioma | Nível |
+| Language | Level |
 |--------|-------|
-| Português | Nativo |
-| Inglês | Fluente |
-| Espanhol | Intermediário |
-| Libras | Básico |
+| Portuguese | Native |
+| English | Fluent |
+| Spanish | Intermediate |
+| Brazilian Sign Language (Libras) | Basic |
 
 ---
 
-## Publicação Científica
+## Scientific Publications
 
-> **Modelagem computacional de epidemias e disseminação de opiniões**  
-> Revista PIBIC 2024 — Ciências Exatas e da Terra
+> **Computational modeling of epidemics and opinion dissemination**  
+> Revista PIBIC 2024 — Exact and Earth Sciences
 
 > **Use of biosolids from a wastewater treatment plant for sunflower cultivation**  
 > Brazilian Journal of Biosystems Engineering (2026)
 
 ---
 
-## Certificações
+## Certifications
 
-- Modelagem Matemática de Epidemias (2022/2023)
-- Estudo de modelos matemáticos de espalhamento de epidemias com vacinação e acoplamento com dinâmicas de opinião (2023/2024)
+- Mathematical Modeling of Epidemics (2022/2023)
+- Study of Mathematical Models of Epidemic Spreading with Vaccination and Coupled Opinion Dynamics (2023/2024)
 
 ---
-**Bandas/Artistas favoritas:**
+**Favorite Bands/Artists:**
 - Angra
 - Charlie Brown Jr.
 - CPM 22
@@ -105,7 +105,7 @@ Olá, meu nome é Bruno M. Benites, tenho 27 anos, sou formado em Engenharia de 
 - The Smiths
 - Alice in Chains
 - Slipknot
-- Restart (Favor, não rir)
+- Restart (Please don't laugh)
 - Gun Dog
 - Radiohead
 - Creed
@@ -113,7 +113,7 @@ Olá, meu nome é Bruno M. Benites, tenho 27 anos, sou formado em Engenharia de 
 - Matanza
 - Cartola
 
-**Franquias de jogos favoritas:**
+**Favorite Game Franchises:**
 - Persona
 - Shin Megami Tensei
 - Ace Attorney
@@ -140,9 +140,11 @@ Olá, meu nome é Bruno M. Benites, tenho 27 anos, sou formado em Engenharia de 
 
 <div align="center">
 
-*"Nas pequenas coisas, encontramos o amor de Deus"*  
-— São Carlo Acutis
+*"In the little things, we find the love of God"*  
+— Saint Carlo Acutis
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=brunombe&color=blue&style=for-the-badge)
 
 </div>
+
+```
