@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 <h1>Bruno Maieiro Benites</h1>
@@ -146,5 +145,3 @@ Hi, my name is Bruno M. Benites. I'm 27 years old, hold a degree in Water Resour
 ![Visitor Count](https://komarev.com/ghpvc/?username=brunombe&color=blue&style=for-the-badge)
 
 </div>
-
-```
