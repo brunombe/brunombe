@@ -15,7 +15,7 @@
 
 ## About Me
 
-Hi, my name is Bruno M. Benites. I'm 27 years old, hold a degree in Water Resources and Environmental Engineering from UFF, and am currently pursuing a Computer Science degree at the same institution. Right now, I work as a **Software Developer and Technological Innovation Fellow (FAPERJ)** at Pitecg, focusing on ecosystem monitoring and urban risk management solutions. Welcome to my GitHub profile!!
+Hi, I’m Bruno M. Benites, a 27-year-old Water Resources and Environmental Engineer currently expanding my technical expertise with a second degree in Computer Science at Universidade Federal Fluminense (UFF) in Niterói, Brazil. Right now, I work as a **Software Developer and Technological Innovation Fellow (FAPERJ)** at Pitecg, focusing on ecosystem monitoring and urban risk management solutions. Welcome to my GitHub profile!!
 
 - 🖥️ I build **scalable Python APIs (FastAPI)** with asynchronous routines for webhook and data processing
 - 📊 I develop **dynamic dashboards** with React + TypeScript + ApexCharts and interactive geospatial maps with Leaflet
